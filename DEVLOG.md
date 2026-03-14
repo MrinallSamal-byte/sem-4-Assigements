@@ -14,3 +14,4 @@
 - 2026-06-01: Jotted down one edge case worth checking when there is time.
 - 2026-06-19: Noted a few naming nits while browsing the source and left reminders for a cleanup pass.
 - 2026-12-31: trimmed a few stale notes from earlier in the year.
+- 2026-03-14: Reviewed the project's open questions and closed a couple of them mentally.

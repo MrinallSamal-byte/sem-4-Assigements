@@ -1,3 +1,4 @@
 # Dev Log
 
 - 2026-03-07: Added a reminder to test the happy path again after the next change.
+- 2026-03-18: Noted that a short example would help explain the main entry point.

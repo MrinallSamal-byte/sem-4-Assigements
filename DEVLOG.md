@@ -3,3 +3,4 @@
 - 2026-03-07: Added a reminder to test the happy path again after the next change.
 - 2026-03-18: Noted that a short example would help explain the main entry point.
 - 2026-03-20: Read through the older notes and merged the duplicates.
+- 2026-03-25: Thought about simplifying a helper or two; nothing urgent, just noted it down.

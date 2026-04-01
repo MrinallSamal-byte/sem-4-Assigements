@@ -4,3 +4,4 @@
 - 2026-03-18: Noted that a short example would help explain the main entry point.
 - 2026-03-20: Read through the older notes and merged the duplicates.
 - 2026-03-25: Thought about simplifying a helper or two; nothing urgent, just noted it down.
+- 2026-04-01: Wrote down one open question about configuration defaults.

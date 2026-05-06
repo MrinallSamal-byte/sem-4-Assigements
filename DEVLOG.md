@@ -6,3 +6,4 @@
 - 2026-03-25: Thought about simplifying a helper or two; nothing urgent, just noted it down.
 - 2026-04-01: Wrote down one open question about configuration defaults.
 - 2026-04-06: Small notes pass: jotted down a couple of spots where the docs could be clearer.
+- 2026-05-06: Kept things short today: just a review pass and a note for next time.

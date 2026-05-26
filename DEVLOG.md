@@ -10,3 +10,4 @@
 - 2026-05-09: Spent a few minutes thinking about how to make the docs easier to skim.
 - 2026-05-19: Small catch-up session: read the latest notes and added one thought.
 - 2026-05-22: Looked at the examples again and wrote down one idea to make them clearer.
+- 2026-05-26: Light docs review: the wording in the intro could be tightened a little.

@@ -12,3 +12,4 @@
 - 2026-05-22: Looked at the examples again and wrote down one idea to make them clearer.
 - 2026-05-26: Light docs review: the wording in the intro could be tightened a little.
 - 2026-06-01: Jotted down one edge case worth checking when there is time.
+- 2026-06-19: Noted a few naming nits while browsing the source and left reminders for a cleanup pass.

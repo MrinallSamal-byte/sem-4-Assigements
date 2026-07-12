@@ -16,3 +16,4 @@
 - 2026-12-31: trimmed a few stale notes from earlier in the year.
 - 2026-03-14: Reviewed the project's open questions and closed a couple of them mentally.
 - 2026-06-04: Tidied up my notes for this repo and parked a few ideas for later.
+- 2026-07-12: Spent a little time reviewing recent changes and checking nothing obvious was missed.

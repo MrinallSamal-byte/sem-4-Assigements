@@ -17,3 +17,4 @@
 - 2026-03-14: Reviewed the project's open questions and closed a couple of them mentally.
 - 2026-06-04: Tidied up my notes for this repo and parked a few ideas for later.
 - 2026-07-12: Spent a little time reviewing recent changes and checking nothing obvious was missed.
+- 2026-08-13: Checked recent issues and bookmarked the ones that look quick to handle.
